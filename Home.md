@@ -66,7 +66,8 @@ Scanner sc = new Scanner(System.in);
 ```
 
 ## 2021.05.30
-    - do while, Switch 문 공부
+
+* do while, Switch 문 공부
     - 반복문, 제어문은 이제 넘어가고 배열을 다시 공부해보자.
     - Swtich case문은 제약 조건이 있음(조건식의 결과는 정수 또는 문자열이여야 하며, case문의 값은 정수,상수,문자열만 가능하다.)
     - 아래와 같은 비즈니스 로직을 구성할 때 유용하게 쓰일 수 있음.
